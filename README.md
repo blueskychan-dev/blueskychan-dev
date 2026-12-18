@@ -31,25 +31,29 @@
 
 ```text
 💬 Programming Languages: 
-C                        43 mins             █████████████████████░░░░   83.74 % 
-Text                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
-S                        3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 % 
+Other                    9 hrs 22 mins       ████████████████░░░░░░░░░   62.93 % 
+C                        2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
+S                        1 hr 57 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.17 % 
+Text                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
+Markdown                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
 
 🔥 Editors: 
-Claude Code              49 mins             ████████████████████████░   94.92 % 
-Neovim                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
+Neovim                   9 hrs               ███████████████░░░░░░░░░░   60.39 % 
+Claude Code              5 hrs 54 mins       ██████████░░░░░░░░░░░░░░░   39.61 % 
 
 🐱‍💻 Projects: 
-DFRoot                   47 mins             ███████████████████████░░   91.10 % 
-Unknown Project          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
-backup-1                 2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
+DFRoot                   4 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   28.45 % 
+Downloads                3 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
+Somtum.Client            2 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+lazerer-somtum           1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
+Development              1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
 
 💻 Operating System: 
-Linux                    52 mins             █████████████████████████   100.00 % 
+Linux                    14 hrs 54 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 17/12/2026 04:25:07 UTC
+ Last Updated on 18/12/2026 03:43:20 UTC
 <!--END_SECTION:waka-->
 
 # ✈️ My Social Media
