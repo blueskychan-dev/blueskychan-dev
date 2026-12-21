@@ -31,29 +31,28 @@
 
 ```text
 💬 Programming Languages: 
-Other                    8 hrs 25 mins       ████████████████░░░░░░░░░   62.21 % 
-C                        2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
-S                        1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-Text                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
-Markdown                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Other                    3 hrs 6 mins        ███████████░░░░░░░░░░░░░░   45.39 % 
+C                        2 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   33.31 % 
+S                        1 hr 21 mins        █████░░░░░░░░░░░░░░░░░░░░   19.86 % 
+Text                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 
 🔥 Editors: 
-Neovim                   8 hrs 25 mins       ████████████████░░░░░░░░░   62.18 % 
-Claude Code              5 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   37.82 % 
+Claude Code              3 hrs 44 mins       ██████████████░░░░░░░░░░░   54.83 % 
+Neovim                   3 hrs 5 mins        ███████████░░░░░░░░░░░░░░   45.17 % 
 
 🐱‍💻 Projects: 
-DFRoot                   3 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   28.30 % 
-Downloads                3 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
-Somtum.Client            2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
-lazerer-somtum           1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-idk.txt                  1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
+DFRoot                   3 hrs 37 mins       █████████████░░░░░░░░░░░░   53.17 % 
+lazerer-somtum           1 hr 33 mins        ██████░░░░░░░░░░░░░░░░░░░   22.87 % 
+Downloads                55 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Development              20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
+mind                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
 
 💻 Operating System: 
-Linux                    13 hrs 32 mins      █████████████████████████   100.00 % 
+Linux                    6 hrs 50 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 20/12/2026 03:23:23 UTC
+ Last Updated on 21/12/2026 03:43:47 UTC
 <!--END_SECTION:waka-->
 
 # ✈️ My Social Media
