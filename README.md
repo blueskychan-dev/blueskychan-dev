@@ -31,20 +31,32 @@
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    9 hrs 41 mins       █████████████████████░░░░   84.02 % 
+HTML                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+Python                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
+sh                       20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+EBNF                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Codex Vscode             4 hrs 57 mins       ███████████░░░░░░░░░░░░░░   43.03 % 
+Neovim                   3 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   28.32 % 
+Codex CLI                1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
+Antigravity CLI          1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
+Zsh                      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+Development              6 hrs 57 mins       ███████████████░░░░░░░░░░   60.30 % 
+luma                     3 hrs 24 mins       ███████░░░░░░░░░░░░░░░░░░   29.49 % 
+lazerer-somtum           23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 % 
+Terminal                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+mind                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    11 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 27/12/2026 03:58:44 UTC
+ Last Updated on 28/12/2026 04:27:56 UTC
 <!--END_SECTION:waka-->
 
 # ✈️ My Social Media
