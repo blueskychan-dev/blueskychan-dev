@@ -31,32 +31,32 @@
 
 ```text
 💬 Programming Languages: 
-Other                    29 hrs 32 mins      ████████████████░░░░░░░░░   63.30 % 
-Markdown                 7 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Assembly                 3 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
-Python                   2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
-sh                       1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+Other                    28 hrs 43 mins      ██████████████░░░░░░░░░░░   56.85 % 
+Markdown                 8 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.88 % 
+Assembly                 4 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+Python                   3 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
+sh                       2 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
 
 🔥 Editors: 
-Codex CLI                17 hrs 23 mins      █████████░░░░░░░░░░░░░░░░   37.28 % 
-Neovim                   13 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   28.50 % 
-Codex Vscode             12 hrs 10 mins      ███████░░░░░░░░░░░░░░░░░░   26.09 % 
-Zsh                      1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
-Antigravity CLI          1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+Codex CLI                21 hrs 25 mins      ███████████░░░░░░░░░░░░░░   42.39 % 
+Codex Vscode             13 hrs 27 mins      ███████░░░░░░░░░░░░░░░░░░   26.62 % 
+Neovim                   11 hrs 9 mins       ██████░░░░░░░░░░░░░░░░░░░   22.09 % 
+Zsh                      2 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+Antigravity CLI          1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
 
 🐱‍💻 Projects: 
-luma                     24 hrs 10 mins      █████████████░░░░░░░░░░░░   51.80 % 
-Development              14 hrs 16 mins      ████████░░░░░░░░░░░░░░░░░   30.60 % 
-mind                     2 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
-spectrumOS               2 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
-Terminal                 1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
+luma                     27 hrs 22 mins      ██████████████░░░░░░░░░░░   54.16 % 
+Development              13 hrs 20 mins      ███████░░░░░░░░░░░░░░░░░░   26.41 % 
+mind                     3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+spectrumOS               2 hrs 42 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
+Terminal                 2 hrs 2 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
 
 💻 Operating System: 
-Linux                    46 hrs 39 mins      █████████████████████████   100.00 % 
+Linux                    50 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 31/12/2026 04:48:30 UTC
+ Last Updated on 01/01/2027 05:04:12 UTC
 <!--END_SECTION:waka-->
 
 # ✈️ My Social Media
